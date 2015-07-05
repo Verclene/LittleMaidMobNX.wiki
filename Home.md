@@ -1,1 +1,7 @@
-Welcome to the LittleMaidMobNX wiki!
+# Welcome to the LittleMaidMobNX wiki!
+
+LittleMaidMobNX is an unofficial port of [LittleMaidMob](http://forum.minecraftuser.jp/viewtopic.php?t=176) on **Minecraft 1.8**.
+
+Based on [LittleMaidMobX](http://forum.minecraftuser.jp/viewtopic.php?t=23347) 
+
+Looking for Textures/Multimodels? Refer to [LittleMaidMobAX](https://github.com/asiekierka/littleMaidMobX/wiki)(*You can also get LMM for 1.7.x)!
