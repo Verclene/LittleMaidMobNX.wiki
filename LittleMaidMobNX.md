@@ -4,4 +4,4 @@ LittleMaidMobNX is an unofficial port of [LittleMaidMob](http://forum.minecraftu
 
 Based on [LittleMaidMobX](http://forum.minecraftuser.jp/viewtopic.php?t=23347) 
 
-Looking for Textures/Multimodels? Refer to [LittleMaidMobAX](https://github.com/asiekierka/littleMaidMobX/wiki)! *You can also get LMM for 1.7.x
+Looking for Textures/Multimodels? Refer to [LittleMaidMobAX](https://github.com/asiekierka/littleMaidMobX/wiki)(*You can also get LMM for 1.7.x)!
