@@ -1,6 +1,6 @@
 # Welcome to the LittleMaidMobNX wiki!
 
-LittleMaidMobNX is an unofficial port of [LittleMaidMob](http://forum.minecraftuser.jp/viewtopic.php?t=176) on **Minecraft 1.8**.
+LittleMaidMobNX is an unofficial port of [LittleMaidMob](http://forum.minecraftuser.jp/viewtopic.php?t=176) for **Minecraft 1.8**.
 
 Based on [LittleMaidMobX](http://forum.minecraftuser.jp/viewtopic.php?t=23347) 
 
