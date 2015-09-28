@@ -8,4 +8,4 @@ Looking for Textures/Multimodels? Refer to [LittleMaidMobAX](https://github.com/
 
 # Tutorial
 _What can I do with this MOD?_
- - See the tutorial -> [LittleMaidMobNX Tutorial](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial)
+ -See the tutorial -> [LittleMaidMobNX Tutorial](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial)
