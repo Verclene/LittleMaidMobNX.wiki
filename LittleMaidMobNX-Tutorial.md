@@ -2,7 +2,7 @@
 ## What is LittleMaid?
 
 ![LittleMaid](http://el-blacklab.net/res/images/lmmnx_t01_01.png)
-<-Look at this cute girl. Yes, she is a LittleMaid. A LittleMaid can fight monsters, bake steaks, heal the master, or etc... in short, she serves you and will be helpful to your life on minecraft!
+<-Look at this cute girl. Yes, she is a LittleMaid. A LittleMaid can fight monsters, make steak, heal the master, or etc... in short, she serves you and will be helpful to your life on minecraft!
 
 ## Employ LittleMaid
 
