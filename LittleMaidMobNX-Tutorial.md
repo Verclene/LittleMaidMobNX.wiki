@@ -53,7 +53,7 @@ These are the main features of LittleMaidMobNX.<br/>
 Put the specific item into LittleMaid's Inventory. **Then Make her Active again.**<br/><br/>
 ![Fencer Mode](http://el-blacklab.net/res/images/lmmnx_t06_02.png)<br/>
 The LittleMaid is now on a **Special Mode**.<br/>
-The Mode LittleMaid switches to changes by items she has.(ex. Put a sword on 1st slot->'Fencer' Mode: the LittleMaid attacks monsters.)<br/>
+The Mode LittleMaid switches to changes by items she has.(ex. Put a sword into the 1st slot->'Fencer' Mode: the LittleMaid attacks monsters.)<br/>
 ![Fencer Mode](http://el-blacklab.net/res/images/lmmnx_t06_03.png)<-Fencer Mode<br/>
 How can you know its patterns? See the Achievement screen, there are **hints** of them!<br/>
 (Moreover, Special Modes can be added by other MODs!)<br/><br/>
