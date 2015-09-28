@@ -50,7 +50,7 @@ If you right click her with sugar again, she follows you again.[Active(Not Wait)
 ## Special Maid Modes
 These are the main features of LittleMaidMobNX.<br/>
 ![Put sword](http://el-blacklab.net/res/images/lmmnx_t06_01.png)<br/>
-Put the specific item on the 1st slot on LittleMaid's Inventory. **Then Make her Active again.**<br/><br/>
+Put the specific item on LittleMaid's Inventory. **Then Make her Active again.**<br/><br/>
 ![Fencer Mode](http://el-blacklab.net/res/images/lmmnx_t06_02.png)<br/>
 The LittleMaid is now on a **Special Mode**.<br/>
 The Mode LittleMaid switches to changes by items she has.(ex. Put a sword on 1st slot->'Fencer' Mode: the LittleMaid attacks monsters.)<br/>
