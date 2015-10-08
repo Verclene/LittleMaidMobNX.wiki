@@ -25,7 +25,7 @@ LittleMaid can have items(inside her skirt!?). Right click LittleMaid(whom you e
 Employed **LittleMaid needs pay!** You have to "pay" her **sugar[s]** as wages.<br/>
 ![Pay her](http://el-blacklab.net/res/images/lmmnx_t03_01.png)<br/>
 Give her sugar[s], as much as possible.<br/>
-The employment period is　up to 7 days. When the remaining period is shorter than 7 days and the LittleMaid have sugar[s], she eats a sugar and the period extends(1 sugar / 1 day). If the period becomes 0 days, she goes on **strike**!(I said 'the employment period' but she 'strikes' when it expires??  ...anyhow...) Don't forget to pay!
+The employment period is　up to 7 days. When the remaining period is shorter than 7 days and the LittleMaid have sugar[s], she eats a sugar and the period extends(1 sugar / 1 day). If the period becomes 0 days, she goes on **strike**! Don't forget to pay!
 
 ### While LittleMaid is on strike?
 
