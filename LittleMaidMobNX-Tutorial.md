@@ -2,59 +2,59 @@
 ## What is LittleMaid?
 
 ![LittleMaid](http://el-blacklab.net/res/images/lmmnx_t01_01.png)
-<-Look at this cute girl. Yes, she is a LittleMaid. A LittleMaid can fight monsters, make steak, heal the master, or etc... in short, she serves you and will be helpful to your life on minecraft!
+<-Look at this cute girl. Yes, she is a littlemaid. Littlemaids can fight with monsters, make steaks, heal the master, and more. In short, they help you and will be helpful to your life on Minecraft!
 
 ## Employ LittleMaid
 
-LittleMaid spawns plains, forests, and etc.<br/>
-You have to **employ** her before you get her help.<br/>
+Littlemaids spawn on plains and forests and more.<br/>
+If you want to get their help, you must **employ** them.<br/>
 ![Looking to cake](http://el-blacklab.net/res/images/lmmnx_t01_02.png)<br/>
-When you find her, **right click her with a cake**. You can employ her and then unlock an achievement(1st time only).<br/>
-![Employ](http://el-blacklab.net/res/images/lmmnx_t01_03.png)<br/>
-Employed LittleMaid wears headdress.
+If you select a slot of a cake and touch a wild littlemaid by right-clicking, you can employ the littlemaid. If you employ littlemaids for the first time then, you can unlock an achievement too.<br/>
+![employ](http://el-blacklab.net/res/images/lmmnx_t01_03.png)<br/>
+Employed littlemaids wear a headdress.
 
-You can employ not only one, but 2 and more LittleMaids!
+You can employ plural littlemaids.
 
-## Maid Inventory GUI
+## LittleMaid Inventory GUI
 
 ![GUI](http://el-blacklab.net/res/images/lmmnx_t02_01.png)<br/>
-LittleMaid can have items(inside her skirt!?). Right click LittleMaid(whom you employed) to open the GUI of LittleMaid's inventory.
+Littlemaids can have items (inside her skirt!?). If you touch a employed littlemaid by right-clicking, you can open the GUI of littlemaid's inventory.
 
-## Pay LittleMaid
+## Pay Sugar
 
-Employed **LittleMaid needs pay!** You have to "pay" her **sugar[s]** as wages.<br/>
-![Pay her](http://el-blacklab.net/res/images/lmmnx_t03_01.png)<br/>
-Give her sugar[s], as much as possible.<br/>
-The employment period is　up to 7 days. When the remaining period is shorter than 7 days and the LittleMaid have sugar[s], she eats a sugar and the period extends(1 sugar / 1 day). If the period becomes 0 days, she goes on **strike**! Don't forget to pay!
+Employed **littlemaids want wages!** You must "pay" **sugar** to them as wages.<br/>
+![Pay to littlemaid](http://el-blacklab.net/res/images/lmmnx_t03_01.png)<br/>
+Give sugar as much as possible to littlemaids.<br/>
+The employment period of a littlemaid is up to 7 days. If the remaining period is shorter than 7 days, and the littlemaid has sugar, it eats sugar and extends the period (1 sugar / 1 day). If the period becomes 0 days, it goes on **strike**! Don't forget to pay!
 
-### While LittleMaid is on strike?
+### What should I do while LittleMaid is on strike?
 
-A LittleMaid who is on strike doesn't work. If you want her help again, you must re-employ her. Right click her with a cake, and she will be in a good mood.
+Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of a cake and touch the littlemaid by right-clicking. Then, the littlemaid becomes in a good mood and terminate the strike.
 
-## Following the master(Basic Mode)
+## Following the Master(Basic Mode)
 
 ![Pay her](http://el-blacklab.net/res/images/lmmnx_t04_01.png)<br/>
-Employed LittleMaid follows you(on SMP, follows her master).<br/>
+Employed littlemaids follow you(on SMP, follow their master).<br/>
 ![Pay her](http://el-blacklab.net/res/images/lmmnx_t04_02.png)<br/>
-When you have a sugar in your hand, she comes nearer.
+When you have sugar in your hand, they come nearer.
 
-# How does LittleMaid work?
+# How do LittleMaids work?
 ## Wait Mode
-Right click a LittleMaid with sugar to make her **Wait** Mode.[Wait]<br/>
+If you select a slot of sugar and touch a littlemaid at escort mode by right-clicking, the littlemaid switches to **Wait** Mode.<br/>
 ![Wait](http://el-blacklab.net/res/images/lmmnx_t05_01.png)<br/>
-LittleMaid on Wait Mode does nothing. She is just waiting your coming home.<br/>
-Needless to say, even on Wait Mode, she will go on strike when the employment period expires.<br/><br/>
-If you right click her with sugar again, she follows you again.[Active(Not Wait)]
-![Re-active](http://el-blacklab.net/res/images/lmmnx_t05_02.png)
+Littlemaids at Wait Mode do nothing. They just wait for your coming home.<br/>
+Needless to say, even on wait mode, they go on strike when the employment period expires.<br/><br/>
+![Re-active](http://el-blacklab.net/res/images/lmmnx_t05_02.png)<br/>
+If you select a slot of sugar and touch a littlemaid at escort mode by right-clicking, it follows you again.
 
 ## Special Maid Modes
 These are the main features of LittleMaidMobNX.<br/>
 ![Put sword](http://el-blacklab.net/res/images/lmmnx_t06_01.png)<br/>
-Put the specific item into LittleMaid's Inventory. **Then Make her Active again.**<br/><br/>
+If you set the specific items into a littlemaid's storage slot and **switch to active mode it again**,<br/><br/>
 ![Fencer Mode](http://el-blacklab.net/res/images/lmmnx_t06_02.png)<br/>
-The LittleMaid is now on a **Special Mode**.<br/>
-The Mode LittleMaid switches to changes by items she has.(ex. Put a sword into the 1st slot->'Fencer' Mode: the LittleMaid attacks monsters.)<br/>
+the littlemaid switches to the **Special Mode**.<br/>
+The Modes of littlemaids switch by items they have.(Ex. Set a sword into the 1st slot for "Fencer" Mode. Littlemaids at the mode attack monsters.)<br/>
 ![Fencer Mode](http://el-blacklab.net/res/images/lmmnx_t06_03.png)<-Fencer Mode<br/>
-How can you know its patterns? See the Achievement screen, there are **hints** of them!<br/>
+How can you know its patterns? Look at the Achievement screen. There are **hints** of the patterns!<br/>
 (Moreover, Special Modes can be added by other MODs!)<br/><br/>
-If items which she has do not correspond any patterns, she switches to Basic Mode('Escorter').
+If items that littlemaids do not correspond any patterns, they switch to basic mode("Escort").
