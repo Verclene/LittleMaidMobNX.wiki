@@ -41,7 +41,7 @@ The employment period of a littlemaid is up to 7 days. If the remaining period i
 
 ### What should I do while LittleMaids are on strike?
 
-Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of cakes and touch the littlemaids by right-clicking. Then, the littlemaid becomes in a good mood and terminate the strike.
+Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of cakes and touch the littlemaids by right-clicking. Then, the littlemaids becomes in a good mood and terminate the strike.
 
 ## Following the Master(Basic Mode "Escort")
 
