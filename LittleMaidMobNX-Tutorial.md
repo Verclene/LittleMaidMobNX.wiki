@@ -27,9 +27,9 @@ Employed **littlemaids want wages!** You must "pay" **sugar** to them as wages.<
 Give sugar as much as possible to littlemaids.<br/>
 The employment period of a littlemaid is up to 7 days. If the remaining period is shorter than 7 days, and the littlemaid has sugar, it eats sugar and extends the period (1 sugar / 1 day). If the period becomes 0 days, it goes on **strike**! Don't forget to pay!
 
-### What should I do while LittleMaid is on strike?
+### What should I do while LittleMaids are on strike?
 
-Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of a cake and touch the littlemaid by right-clicking. Then, the littlemaid becomes in a good mood and terminate the strike.
+Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of a cake and touch a littlemaid who was on strike by right-clicking. Then, the littlemaid becomes in a good mood and terminate the strike.
 
 ## Following the Master(Basic Mode "Escort")
 
