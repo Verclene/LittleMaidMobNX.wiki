@@ -31,10 +31,11 @@ The employment period of a littlemaid is up to 7 days. If the remaining period i
 
 Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of a cake and touch the littlemaid by right-clicking. Then, the littlemaid becomes in a good mood and terminate the strike.
 
-## Following the Master(Basic Mode)
+## Following the Master(Basic Mode "Escort")
 
 ![Pay her](http://el-blacklab.net/res/images/lmmnx_t04_01.png)<br/>
-Employed littlemaids follow you(on SMP, follow their master).<br/>
+If you employ littlemaids, they switch to **Escort** Mode.<br/>
+LittleMaids at escort mode follow you (on SMP, follow their master).<br/>
 ![Pay her](http://el-blacklab.net/res/images/lmmnx_t04_02.png)<br/>
 When you have sugar in your hand, they come nearer.
 
