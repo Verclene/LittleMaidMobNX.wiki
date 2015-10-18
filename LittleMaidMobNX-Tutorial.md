@@ -4,7 +4,7 @@
 ![LittleMaids](http://yahoo.jp/box/VvoTxF)
 <-Look at these cute girls. Yes, they are littlemaids. Littlemaids can fight with monsters, make steaks, heal the master, and more. In short, they help you and will be helpful to your life on Minecraft!
 
-## Employ LittleMaid
+## Employ LittleMaids
 
 Littlemaids spawn on plains and forests and more.<br/>
 If you want to get their help, you must **employ** them.<br/>
