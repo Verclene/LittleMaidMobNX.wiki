@@ -46,7 +46,7 @@ If you select a slot of sugar and touch a littlemaid at escort mode by right-cli
 Littlemaids at Wait Mode do nothing. They just wait for your coming home.<br/>
 Needless to say, even on wait mode, they go on strike when the employment period expires.<br/><br/>
 ![Re-active](http://el-blacklab.net/res/images/lmmnx_t05_02.png)<br/>
-If you select a slot of sugar and touch a littlemaid at escort mode by right-clicking, it follows you again.
+If you select a slot of sugar and touch a littlemaid at wait mode by right-clicking, it follows you again.
 
 ## Special Maid Modes
 These are the main features of LittleMaidMobNX.<br/>
