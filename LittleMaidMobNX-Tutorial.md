@@ -1,3 +1,15 @@
+# Contents
+* [What should I do first?](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#what-should-i-do-first)
+	* [What are LittleMaids?](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#what-are-littlemaids)
+	* [Employ LittleMaids](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#employ-littlemaids)
+	* [LittleMaid Inventory GUI](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#littlemaid-inventory-gui)
+	* [Pay Sugar](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#pay-sugar)
+		* [What should I do while LittleMaids are on strike?](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#what-should-i-do-while-littlemaids-are-on-strike)
+	* [Following the Master(Basic Mode "Escort")](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#following-the-masterbasic-mode-escort)
+* [How do LittleMaids work?](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#how-do-littlemaids-work)
+	* [Wait Mode](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#wait-mode)
+	* [Special Maid Modes](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial#special-maid-modes)
+
 # What should I do first?
 ## What are LittleMaids?
 
