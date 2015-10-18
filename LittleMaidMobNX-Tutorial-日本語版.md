@@ -1,3 +1,15 @@
+# 目次
+* [私は最初に何をするべきですか？](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E7%A7%81%E3%81%AF%E6%9C%80%E5%88%9D%E3%81%AB%E4%BD%95%E3%82%92%E3%81%99%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%A7%E3%81%99%E3%81%8B)
+	* [リトルメイドとは](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E3%83%AA%E3%83%88%E3%83%AB%E3%83%A1%E3%82%A4%E3%83%89%E3%81%A8%E3%81%AF)
+	* [リトルメイドを雇用する](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E3%83%AA%E3%83%88%E3%83%AB%E3%83%A1%E3%82%A4%E3%83%89%E3%82%92%E9%9B%87%E7%94%A8%E3%81%99%E3%82%8B)
+	* [リトルメイドインベントリGUI](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E3%83%AA%E3%83%88%E3%83%AB%E3%83%A1%E3%82%A4%E3%83%89%E3%82%A4%E3%83%B3%E3%83%99%E3%83%B3%E3%83%88%E3%83%AAgui)
+	* [砂糖を払う](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E7%A0%82%E7%B3%96%E3%82%92%E6%89%95%E3%81%86)
+		* [リトルメイドがストライキしている間、私は何をするべきですか？](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E3%83%AA%E3%83%88%E3%83%AB%E3%83%A1%E3%82%A4%E3%83%89%E3%81%8C%E3%82%B9%E3%83%88%E3%83%A9%E3%82%A4%E3%82%AD%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E9%96%93%E7%A7%81%E3%81%AF%E4%BD%95%E3%82%92%E3%81%99%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%A7%E3%81%99%E3%81%8B)
+	* [主人について行く(基本モード「従者」)](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E4%B8%BB%E4%BA%BA%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E8%A1%8C%E3%81%8F%E5%9F%BA%E6%9C%AC%E3%83%A2%E3%83%BC%E3%83%89%E5%BE%93%E8%80%85)
+* [リトルメイドはどうやって働きますか？](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E3%83%AA%E3%83%88%E3%83%AB%E3%83%A1%E3%82%A4%E3%83%89%E3%81%AF%E3%81%A9%E3%81%86%E3%82%84%E3%81%A3%E3%81%A6%E5%83%8D%E3%81%8D%E3%81%BE%E3%81%99%E3%81%8B)
+	* [ウェイトモード](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E3%82%A6%E3%82%A7%E3%82%A4%E3%83%88%E3%83%A2%E3%83%BC%E3%83%89)
+	* [特殊メイドモード](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E7%89%B9%E6%AE%8A%E3%83%A1%E3%82%A4%E3%83%89%E3%83%A2%E3%83%BC%E3%83%89)
+
 # 私は最初に何をするべきですか？
 ## リトルメイドとは
 
