@@ -1,5 +1,5 @@
 # What should I do first?
-## What is LittleMaid?
+## What are LittleMaids?
 
 ![LittleMaids](http://yahoo.jp/box/VvoTxF)
 <-Look at these cute girls. Yes, they are littlemaids. Littlemaids can fight with monsters, make steaks, heal the master, and more. In short, they help you and will be helpful to your life on Minecraft!
