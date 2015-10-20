@@ -1,3 +1,7 @@
+# Contents
+* [How to Open the GUI](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaid-Inentory-GUI#how-to-open-the-gui)
+* [Details](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaid-Inentory-GUI#details)
+
 # How to Open the GUI
 If you touch a employed littlemaid by right-clicking, you can open the GUI.
 # Details
