@@ -13,15 +13,18 @@
 # What should I do first?
 ## What are LittleMaids?
 
-![LittleMaids](http://yahoo.jp/box/VvoTxF)
-<-Look at these cute girls. Yes, they are littlemaids. Littlemaids can fight monsters, make steaks, heal the master, and more. In short, they help you and will be helpful to your life on Minecraft!
+![LittleMaids](http://yahoo.jp/box/VvoTxF)<br/>
+Look at these cute girls. Yes, they are littlemaids.<br/>
+Littlemaids can fight monsters, make steaks, heal the master, and more.<br/>
+In short, they help you and will be helpful to your life on Minecraft!
 
 ## Employ LittleMaids
 
 Littlemaids spawn on plains and forests and more.<br/>
 If you want to get their help, you must **employ** them.<br/>
 ![Looking to cake](http://el-blacklab.net/res/images/lmmnx_t01_02.png)<br/>
-To do so, you need select a slot of a cake and touch a wild littlemaid by right-clicking. Then, you can employ the littlemaid. If you employ littlemaids for the first time then, you can unlock an achievement too.<br/>
+To do so, you need select a slot of a cake and touch a wild littlemaid by right-clicking. Then, you can employ the littlemaid.<br/>
+If you employ littlemaids for the first time then, you can unlock an achievement too.<br/>
 ![employ](http://el-blacklab.net/res/images/lmmnx_t01_03.png)<br/>
 Employed littlemaids wear a headdress.
 
@@ -30,7 +33,8 @@ You can employ plural littlemaids.
 ## LittleMaid Inventory GUI
 
 ![GUI](http://el-blacklab.net/res/images/lmmnx_t02_01.png)<br/>
-Littlemaids can have items (inside her skirt!?). If you touch a employed littlemaid by right-clicking, you can open the GUI of littlemaid's inventory.
+Littlemaids can have items (inside her skirt!?).<br/>
+If you touch a employed littlemaid by right-clicking, you can open the GUI of littlemaid's inventory.
 
 ## Pay Sugar
 
