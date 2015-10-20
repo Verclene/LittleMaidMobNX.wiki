@@ -1,3 +1,6 @@
+# How to Open the GUI
+If you touch a employed littlemaid by right-clicking, you can open the GUI.
+# Details
 ![LittleMaid Inventory 01](http://yahoo.jp/box/YMn78w)
 ![LittleMaid Inventory 02](http://yahoo.jp/box/woefWk)<br/>
 (1)Show/Hide Armor Inner Texture<br/>
