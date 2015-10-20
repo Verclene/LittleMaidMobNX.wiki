@@ -1,3 +1,7 @@
+# 目次
+* [GUIを開く方法](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaid-Inentory-GUI-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#gui%E3%82%92%E9%96%8B%E3%81%8F%E6%96%B9%E6%B3%95)
+* [詳細](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaid-Inentory-GUI-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88#%E8%A9%B3%E7%B4%B0)
+
 # GUIを開く方法
 雇用したリトルメイドを右クリックすると、リトルメイドのインベントリGUIを開くことが出来ます。
 # 詳細
