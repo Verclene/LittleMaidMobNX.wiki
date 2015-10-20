@@ -4,7 +4,7 @@
 # Table
 **This table is for about special maid modes.**
 
-|Name|What they do|Specific Items|
+|Mode Name|What they do|Specific Items|
 |---|---|---|
 |Fencer|They battle with enemy mobs by a sword.|Swords|
 |Archer|They battle with enemy mobs by a bow.|Bows|
