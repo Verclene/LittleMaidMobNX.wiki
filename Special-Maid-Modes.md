@@ -1,3 +1,7 @@
+# Contents
+* [What are Special Maid Modes?](https://github.com/Verclene/LittleMaidMobNX/wiki/Special-Maid-Modes#what-are-special-maid-modes)
+* [Table](https://github.com/Verclene/LittleMaidMobNX/wiki/Special-Maid-Modes#table)
+
 # What are Special Maid Modes?
 [Look at here](https://github.com/Verclene/LittleMaidMobNX/wiki/Maid-Modes)
 # Table
