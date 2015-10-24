@@ -1,8 +1,14 @@
+# Contents
+* [What are Basic Maid Modes?](https://github.com/Verclene/LittleMaidMobNX/wiki/Basic-Maid-Modes#what-are-basic-maid-modes)
+* [Follow Mode](https://github.com/Verclene/LittleMaidMobNX/wiki/Basic-Maid-Modes#follow-mode)
+* [Freedom Mode](https://github.com/Verclene/LittleMaidMobNX/wiki/Basic-Maid-Modes#freedom-mode)
+* [Trace Redstone Mode](https://github.com/Verclene/LittleMaidMobNX/wiki/Basic-Maid-Modes#trace-redstone-mode)
+
 # What are Basic Maid Modes?
 [Look at here](https://github.com/Verclene/LittleMaidMobNX/wiki/Maid-Modes)
 
 # Follow Mode
-**Follow Mode** is a default basic mode of littlemaids.
+**Follow mode** is a default basic mode of littlemaids.
 LittleMaids who basic maid mode is follow mode follow their master.<br/>
 
 # Freedom Mode
