@@ -53,7 +53,7 @@ Littlemaids who was on strike do not work. If you want to get their help again, 
 If you employ littlemaids, they switch to **Escort** Mode.<br/>
 LittleMaids at escort mode follow you (on SMP, follow their master).<br/>
 ![Pay her](http://el-blacklab.net/res/images/lmmnx_t04_02.png)<br/>
-When you have sugar in your hand, they come nearer.
+If you select a slot of sugar, they come nearer.
 
 # How do LittleMaids work?
 ## Wait Mode
