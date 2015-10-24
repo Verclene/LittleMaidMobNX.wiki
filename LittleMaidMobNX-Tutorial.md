@@ -26,7 +26,7 @@ If you want to get their help, you must **employ** them.<br/>
 To do so, you need select a slot of a cake and touch a wild littlemaid by right-clicking. Then, you can employ the littlemaid.<br/>
 If you employ littlemaids for the first time then, you can unlock an achievement too.<br/>
 ![employ](http://el-blacklab.net/res/images/lmmnx_t01_03.png)<br/>
-Employed littlemaids wear a headdress.
+Employed littlemaids wear headdresses.
 
 You can employ plural littlemaids.
 
