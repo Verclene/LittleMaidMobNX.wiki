@@ -12,7 +12,7 @@ Are you looking for Textures/Multimodels? Refer to [LittleMaidMobAX](https://git
 	* [Basic Maid Modes](https://github.com/Verclene/LittleMaidMobNX/wiki/Basic-Maid-Modes)
 	* [Special Maid Modes](https://github.com/Verclene/LittleMaidMobNX/wiki/Special-Maid-Modes)
 	* [Wait Mode](https://github.com/Verclene/LittleMaidMobNX/wiki/Wait-Mode)
-	* [LittleMaid Inentory GUI](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaid-Inentory-GUI)
+* [LittleMaid Inentory GUI](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaid-Inentory-GUI)
 	
 # 目次 (日本語)
 * [LittleMaidMobNX Tutorial 日本語版](https://github.com/Verclene/LittleMaidMobNX/wiki/LittleMaidMobNX-Tutorial-%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88)
