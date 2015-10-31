@@ -21,4 +21,4 @@ If you touch a employed littlemaid by right-clicking, you can open the GUI.
 (14)Change LittleMaid's Armor Model<br/>
 (15)Base Model Name<br/>
 (16)Armor Model Name<br/>
-(17)Open Model Select Menu<br/>
+(17)Open Model Select Menu
