@@ -5,8 +5,8 @@
 # GUIを開く方法
 雇用したリトルメイドを右クリックすると、リトルメイドのインベントリGUIを開くことが出来ます。
 # 詳細
-![LittleMaid Inventory 01](http://yahoo.jp/box/YMn78w)
-![LittleMaid Inventory 02](http://yahoo.jp/box/woefWk)<br/>
+![LittleMaid Inventory 01](http://yahoo.jp/box/bMby6B)
+![LittleMaid Inventory 02](http://yahoo.jp/box/R9L7rg)<br/>
 (1)内側防具テクスチャを表示/非表示<br/>
 (2)内側発光防具テクスチャを表示/非表示<br/>
 (3)外側防具テクスチャを表示/非表示<br/>
@@ -19,4 +19,6 @@
 (12)リトルメイドの貯蔵スロット<br/>
 (13)リトルメイドの本体モデルを変更<br/>
 (14)リトルメイドのアーマーモデルを変更<br/>
-(15)モデルセレクト画面を開く
+(15)本体モデルの名前<br/>
+(16)アーマーモデルの名前<br/>
+(17)モデルセレクト画面を開く
