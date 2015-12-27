@@ -12,7 +12,7 @@
 LittleMaids who basic maid mode is follow mode follow their master.<br/>
 
 # Freedom Mode
-If you click "Switch to Freedom Mode" toggle in a littlemaid's inventory GUI by left-clicking, the basic maid mode of the littlemaid switches to **Freedom Mode** and the littlemaid set its **living point** on there.
+If you click "Switch to Freedom Mode" toggle in a littlemaid's inventory GUI, the basic maid mode of the littlemaid switches to **Freedom Mode** and the littlemaid set its **living point** on there.
 Littlemaids who basic maid mode is freedom mode don't follow their master. They live near their living point ever.
 If you click "Switch to Follow Mode" toggle in the littlemaid's inventory GUI by left-clicking, the basic maid mode of the littlemaid switches to follow mode again.
 
