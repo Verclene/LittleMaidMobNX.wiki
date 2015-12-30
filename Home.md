@@ -22,3 +22,12 @@ Do you want textures or multimodels? Refer to [LittleMaidMobAX](https://github.c
 	* [[待機モード]]
 * [[リトルメイドインベントリ | LittleMaid Inentory GUI 日本語版]]
 * [[サウンドパック | サウンドパックの利用方法 日本語版]]
+* [[武器トリガーの設定 日本語版]]
+
+# Information (English)
+### Compatibility with General Gun's (by MG36)
+In order to make a LittleMaid use guns, you have to register 'Bullet' as 'Arrow' Trigger. See [[Weapon Trigger Settings(Japanese) | 武器トリガーの設定 日本語版]] for details.
+
+# お知らせ (日本語)
+### General Gun's (by MG36)　との互換性に関する注意
+リトルメイドが銃を使用できるようにするには，弾薬(Bullet)を'Arrow'モードでトリガーに登録する必要があります．詳しくは[[武器トリガーの設定 日本語版]]をご覧ください．
