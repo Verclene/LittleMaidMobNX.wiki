@@ -7,8 +7,8 @@ _この記事はNX4 Build 109(4.4.109)以降を対象とします_
 
 状態例 | 挙動
 --- | ---
-cfgファイルの名前が「default_Orign」 | default_Orignのテクスチャを指定しているメイドにのみcfgファイルの設定を適用する(\*2)
-cfgファイルの名前が「b16color_Beverly7」 | b16color_Beverly7のテクスチャを指定しているメイドにのみcfgファイルの設定を適用する(\*2)
+cfgファイルの名前が「default_Orign.cfg」 | default_Orignのテクスチャを指定しているメイドにのみcfgファイルの設定を適用する(\*2)
+cfgファイルの名前が「b16color_Beverly7.cfg」 | b16color_Beverly7のテクスチャを指定しているメイドにのみcfgファイルの設定を適用する(\*2)
 cfgファイルが「default_Orign.zip」というアーカイブに格納されていて，cfgファイル名が「littleMaidMob.cfg」の場合 | default_Orignのテクスチャを指定しているメイドにのみcfgファイルの設定を適用する
 cfgファイルが「b16color_Beverly7.zip」というアーカイブに格納されていて，cfgファイル名が「littleMaidMob.cfg」の場合 | b16color_Beverly7というテクスチャが読み込まれている場合には，b16color_Beverly7のテクスチャを指定しているメイドにのみcfgファイルの設定を適用する．<br/>読み込まれていない場合，すべてのテクスチャに対しcfgファイルの設定を適用する
 
