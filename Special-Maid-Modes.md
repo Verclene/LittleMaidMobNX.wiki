@@ -5,7 +5,7 @@
 # What are Special Maid Modes?
 [Look at here](https://github.com/Verclene/LittleMaidMobNX/wiki/Maid-Modes)
 # Table
-|Mode Name|Action Patterns|Corresponding Items|
+|Mode Names|Action Patterns|Corresponding Items|
 |---|---|---|
 |Fencer|They fight enemy mobs by a sword.|Swords|
 |Archer|They fight enemy mobs by a bow.|Bows|
