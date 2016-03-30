@@ -22,6 +22,7 @@ Do you want textures or multimodels? Refer to [LittleMaidMobAX wiki](https://git
 	* [[待機モード]]
 * [[リトルメイドインベントリ | LittleMaid Inentory GUI 日本語版]]
 * [[サウンドパック | サウンドパックの利用方法 日本語版]]
+	*[[サウンドcfgファイルの書式]]
 * [[武器トリガーの設定 日本語版]]
 
 # Information (English)
