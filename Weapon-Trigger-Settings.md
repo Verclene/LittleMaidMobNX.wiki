@@ -1,7 +1,7 @@
 *This page is for after NX4 Build 109(4.4.109).*
 
 # About
-**Item trigger** is the feature of LittleMaidMobNX after NX4 Build 109.
+**Weapon trigger** is the feature of LittleMaidMobNX after NX4 Build 109.
 With the feature, you can register the items that not used as triggers and littlemaids can use them.
 Others of LittleMaidMob that for before Minecraft 1.7.10 have the feature too, but it is changed the how in LittleMaidMobNX.
 
