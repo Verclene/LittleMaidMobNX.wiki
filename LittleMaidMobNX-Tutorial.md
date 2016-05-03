@@ -23,7 +23,7 @@ In short, they help you and will be helpful to your life on Minecraft!
 Littlemaids spawn on plains and forests and more.<br/>
 If you want to get their help, you must **employ** them.<br/>
 ![Looking to cake](http://el-blacklab.net/res/images/lmmnx_t01_02.png)<br/>
-To do so, you need select a slot of a cake and touch a wild littlemaid by right-clicking. Then, you can employ the littlemaid.<br/>
+To do so, you need to select a slot of a cake and right-click a wild littlemaid. Then, you can employ the littlemaid.<br/>
 If you employ littlemaids for the first time then, you can unlock an achievement too.<br/>
 ![employ](http://el-blacklab.net/res/images/lmmnx_t01_03.png)<br/>
 Employed littlemaids wear headdresses.
@@ -34,7 +34,7 @@ You can employ plural littlemaids.
 
 ![GUI](http://el-blacklab.net/res/images/lmmnx_t02_01.png)<br/>
 Littlemaids can have items (inside her skirt!?).<br/>
-If you touch a employed littlemaid by right-clicking, you can open the GUI of littlemaid's inventory.
+If you right-click a employed littlemaid, you can open the GUI of littlemaid's inventory.
 
 ## Pay Sugar
 
@@ -45,7 +45,7 @@ The employment period of a littlemaid is up to 7 days. If the remaining period i
 
 ### What should I do while LittleMaids are on strike?
 
-Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of cakes and touch the littlemaids by right-clicking. Then, the littlemaids becomes in a good mood and terminate the strike.
+Littlemaids who was on strike do not work. If you want to get their help again, you must re-employ them. To do so, you need to select a slot of cakes and right-click the littlemaids. Then, the littlemaids becomes in a good mood and terminate the strike.
 
 ## Following the Master(Basic Mode "Escort")
 
@@ -57,12 +57,12 @@ If you select a slot of sugar, they come nearer.
 
 # How do LittleMaids work?
 ## Wait Mode
-If you select a slot of sugar and touch a littlemaid at escort mode by right-clicking, the littlemaid switches to **Wait** Mode.<br/>
+If you select a slot of sugar and right-click a littlemaid at escort mode, the littlemaid switches to **Wait** Mode.<br/>
 ![Wait](http://el-blacklab.net/res/images/lmmnx_t05_01.png)<br/>
 Littlemaids at Wait Mode do nothing. They just wait for your coming home.<br/>
 Needless to say, even on wait mode, they go on strike when the employment period expires.<br/><br/>
 ![Re-active](http://el-blacklab.net/res/images/lmmnx_t05_02.png)<br/>
-If you select a slot of sugar and touch a littlemaid at wait mode by right-clicking, it follows you again.
+If you select a slot of sugar and right-click a littlemaid at wait mode, it follows you again.
 
 ## Special Maid Modes
 These are the main features of LittleMaidMobNX.<br/>
