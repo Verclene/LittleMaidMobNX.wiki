@@ -70,8 +70,8 @@ These are the main features of LittleMaidMobNX.<br/>
 If you set the specific items into a littlemaid's storage slot and **switch to active mode it again**,<br/><br/>
 ![Fencer Mode](http://el-blacklab.net/res/images/lmmnx_t06_02.png)<br/>
 the littlemaid switches to the **Special Mode**.<br/>
-The Modes of littlemaids switch by items they have.(Ex. Set a sword into the 1st slot for "Fencer" Mode. Littlemaids at the mode attack monsters.)<br/>
+The Modes of littlemaids is switched by the items they have.(Ex. Set a sword into the 1st slot for "Fencer" Mode. Littlemaids at the mode attack monsters.)<br/>
 ![Fencer Mode](http://el-blacklab.net/res/images/lmmnx_t06_03.png)<-Fencer Mode<br/>
-How can you know its patterns? Look at the Achievement screen. There are **hints** of the patterns!<br/>
+How can you know its patterns? See the Achievement screen. There are **hints** of the patterns!<br/>
 (Moreover, Special Modes can be added by other MODs!)<br/><br/>
 If items that littlemaids do not correspond any patterns, they switch to basic mode("Escort").
