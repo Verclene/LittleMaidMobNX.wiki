@@ -13,6 +13,7 @@ Do you want textures or multimodels? Refer to [LittleMaidMobAX wiki](https://git
 	* [[Special Maid Modes]]
 	* [[Wait Mode]]
 * [[LittleMaid Inentory GUI]]
+* [[Weapon Trigger Settings]]
 	
 # 目次 (日本語)
 * [[LittleMaidMobNX Tutorial 日本語版]]
